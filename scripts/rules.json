@@ -1,0 +1,18 @@
+{
+  "_note": "Edit freely. Limits change: verify them in each platform's help pages. 'counting' is x (weighted, approximate twitter-text), graphemes (approximate) or chars.",
+  "platforms": {
+    "x":         {"limit": 280,  "counting": "x",         "max_hashtags": 2},
+    "linkedin":  {"limit": 3000, "counting": "chars",     "max_hashtags": 3},
+    "threads":   {"limit": 500,  "counting": "chars",     "max_hashtags": 1},
+    "bluesky":   {"limit": 300,  "counting": "graphemes", "max_hashtags": 2},
+    "instagram": {"limit": 2200, "counting": "chars",     "max_hashtags": 5},
+    "tiktok":    {"limit": 4000, "counting": "chars",     "max_hashtags": 5},
+    "youtube":   {"limit": 100,  "counting": "chars",     "max_hashtags": 3, "_field": "title"},
+    "reddit":    {"limit": 300,  "counting": "chars",     "max_hashtags": 0, "_field": "title"}
+  },
+  "phrases": {
+    "Filler": ["in today's fast-paced world", "game-changer", "game changer", "unlock the power", "let's dive in", "revolutionize", "revolutionise", "delve", "supercharge", "next-level", "cutting-edge", "seamless", "leverage"],
+    "Engagement bait": ["like if you agree", "follow for more", "repost if", "retweet if", "tag a friend", "smash that like", "comment yes", "drop a", "who else", "agree?"],
+    "Hype": ["guaranteed", "100% proven", "secret hack", "nobody is talking about", "this changes everything", "you won't believe", "mind-blowing", "insane"]
+  }
+}

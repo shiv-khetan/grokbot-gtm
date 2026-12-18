@@ -1,0 +1,3 @@
+experiment_id,pattern_id,platform,metric,hypothesis,target_uplift,min_posts,start_date,review_date,status
+E1,P1,x,saves+shares,A what-to-bring checklist thread gets more saves and shares than a plain announcement,1.2,5,2026-11-03,2026-11-24,running
+E2,P3,x,saves+shares,Leading with a photo of a repaired item gets more saves and shares,1.2,4,2026-11-20,2026-12-11,running

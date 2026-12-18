@@ -1,1 +1,1 @@
-post_url,published_at,observed_at,version,reader,format,goal,views,likes,replies,reposts,saves,notes
+post_id,platform,url,published_at,observed_at,audience,format,pattern_id,experiment_id,goal,views,likes,comments,reposts,shares,saves,clicks,follows,avg_watch_s,notes
